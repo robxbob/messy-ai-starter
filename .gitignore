@@ -1,1 +1,3 @@
-ollama_data/
+.env
+
+ollama/ollama_data/

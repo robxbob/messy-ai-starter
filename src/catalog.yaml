@@ -1,0 +1,5 @@
+servers:
+  - name: "postgres-mcp"
+    image: "crystaldba/postgres-mcp:latest"
+    env:
+      - "DATABASE_URI=postgresql://${POSTGRES_USER}:${POSTGRES_PASSWORD}@postgres"
